@@ -31,7 +31,7 @@ function parseDate(value) {
   return date;
 }
 
-function f xbuildDateFilter(startDate, endDate) {
+function buildDateFilter(startDate, endDate) {
   const filter = {};
   if (startDate) filter.$gte = startDate;
   if (endDate) filter.$lte = endDate;
