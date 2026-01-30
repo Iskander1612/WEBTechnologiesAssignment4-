@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytical Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Time-Series Analytics</h1>
+        <p>Filter measurements, visualize trends, and compute metrics.</p>
+      </header>
+
+      <section class="panel">
+        <form id="controls" class="controls">
+          <label>
+            Field
+            <select id="fieldSelect"></select>
+          </label>
+          <label>
+            Start date
+            <input id="startDate" type="date" />
+          </label>
+          <label>
+            End date
+            <input id="endDate" type="date" />
+          </label>
+          <button type="submit">Load Data</button>
+        </form>
+        <div id="message" class="message"></div>
+      </section>
+
+      <section class="panel">
+        <canvas id="chart" height="140"></canvas>
+      </section>
+
+      <section class="panel metrics">
+        <div>
+          <h3>Average</h3>
+          <p id="avg">-</p>
+        </div>
+        <div>
+          <h3>Minimum</h3>
+          <p id="min">-</p>
+        </div>
+        <div>
+          <h3>Maximum</h3>
+          <p id="max">-</p>
+        </div>
+        <div>
+          <h3>Std. Dev.</h3>
+          <p id="stdDev">-</p>
+        </div>
+        <div>
+          <h3>Count</h3>
+          <p id="count">-</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

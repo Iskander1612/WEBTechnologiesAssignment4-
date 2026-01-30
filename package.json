@@ -1,0 +1,14 @@
+{
+  "name": "analytical-platform",
+  "version": "1.0.0",
+  "description": "Analytical platform for time-series data using Node.js, Express, MongoDB, and Chart.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.6.1"
+  }
+}
